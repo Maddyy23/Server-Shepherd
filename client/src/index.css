@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Design tokens and shared classes for consistent UI */
+:root{
+  --card-radius: 1.25rem; /* rounded-2xl */
+  --card-padding-sm: 1rem; /* 16px */
+  --card-padding: 1.5rem;  /* 24px */
+  --card-padding-lg: 2rem;  /* 32px */
+  --muted: rgba(255,255,255,0.06);
+  --muted-2: rgba(255,255,255,0.10);
+  --accent-border: rgba(255,255,255,0.10);
+}
+
+/* Reusable card wrapper */
+.card {
+  @apply backdrop-blur-xl shadow-2xl overflow-hidden;
+  border-radius: var(--card-radius);
+  border: 1px solid var(--accent-border);
+}
+
+/* Card header styling */
+.card-header {
+  padding: var(--card-padding) var(--card-padding);
+  border-bottom: 1px solid var(--muted-2);
+  background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+}
+
+/* Card body spacing */
+.card-body {
+  padding: var(--card-padding-lg);
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+/* Small card body */
+.card-body-sm {
+  padding: var(--card-padding);
+}
+
+/* Status / badge consistent */
+.badge {
+  @apply text-xs font-semibold px-3 py-1 rounded-full;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+/* Connection pill */
+.status-pill {
+  @apply flex items-center gap-2 px-3 py-2 rounded-2xl border-2;
+  border-color: var(--accent-border);
+  background: rgba(255,255,255,0.02);
+}

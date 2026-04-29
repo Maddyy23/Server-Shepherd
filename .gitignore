@@ -1,0 +1,44 @@
+### Node / JS
+node_modules/
+dist/
+/.env
+.env.local
+.env.*.local
+
+### Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+venv*/
+env/
+ENV/
+/.venv
+/.env
+
+### Logs and runtime
+server/backend/logs/
+backend/logs/
+*.log
+
+### Editor / OS
+.vscode/
+.idea/
+/*.swp
+Thumbs.db
+.DS_Store
+
+### Build artifacts
+/build
+/.parcel-cache
+
+### Misc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+### Git submodules placeholder (if you convert nested repos to submodules)
+# server/ and backend/ may be separate repos — do NOT add their .git directories to this repo
+server/.git
+backend/.git
